@@ -1,0 +1,110 @@
+{
+  "info": {
+    "_postman_id": "45e30dce-125a-4600-ac5e-3dd0d570b9d6",
+    "name": "db_prueba",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "48463523",
+    "_collection_link": "https://go.postman.co/collection/48463523-45e30dce-125a-4600-ac5e-3dd0d570b9d6?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "pureba_de_integridad",
+      "item": [
+        {
+          "name": "estado",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": []
+        },
+        {
+          "name": "info_general",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "crear_operacion",
+      "item": [
+        {
+          "name": "Operacion",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"operador\": \"/\",\r\n    \"operando1\": 157,\r\n    \"operando2\": 3\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/operaciones",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "operaciones"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "historial_nodos",
+      "item": [
+        {
+          "name": "nodo1",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": []
+        },
+        {
+          "name": "nodo2",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": []
+        },
+        {
+          "name": "nodo3",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": []
+        },
+        {
+          "name": "nodo4",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": []
+        },
+        {
+          "name": "historial",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
